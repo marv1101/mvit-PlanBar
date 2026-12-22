@@ -42,7 +42,7 @@ testing = [
     "pytest-cov>=4.0",
     "httpx>=0.26.0",
     "coverage>=7.0",
-    "pypdf>=6.21.4,<7"
+    "pypdf>=6.21.4,<8"
 ]
 
 [project.scripts]
